@@ -1,0 +1,18 @@
+{
+  "name": "faucet-tool",
+  "version": "1.0.0",
+  "description": "A tool for claiming faucet rewards",
+  "main": "领水.js",
+  "type": "module",
+  "scripts": {
+    "start": "node 领水.js"
+  },
+  "dependencies": {
+    "ws": "^8.12.0",
+    "inquirer": "^9.2.0",
+    "node-fetch": "^2.6.7",
+    "argon2": "^0.31.2"
+  },
+  "author": "",
+  "license": "ISC"
+}
